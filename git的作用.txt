@@ -1,0 +1,4 @@
+Git 安装目录（D:\Git）和 Git 仓库是两回事：
+D:\Git 是 Git 软件本身
+D:\Git\my-project 是你的项目代码，Git 用来跟踪它
+不会冲突，放心用。
